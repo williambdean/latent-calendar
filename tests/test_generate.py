@@ -1,4 +1,5 @@
 import numpy as np
+import pandas as pd
 import pytest
 
 from latent_calendar.const import FULL_VOCAB
@@ -114,11 +115,18 @@ def test_concentration_scale_reproducible(fitted_model) -> None:
     np.testing.assert_array_equal(df1.values, df2.values)
 
 
+def test_dummy_model_create_removed() -> None:
+    # DummyModel.create() passed None into fit() and could never work.
+    # It was removed in favor of from_prior and from_segments.
+    assert not hasattr(DummyModel, "create")
+
+
 def test_dummy_model_from_segments(df_segments) -> None:
     model = DummyModel.from_segments(df_segments)
 
     assert model.n_components == 2
     assert model.components_.shape == (2, 168)
+    assert model.segment_names_ == ["Mornings", "Evenings"]
 
     sampler = model.create_sampler(random_state=0)
     df_weights, df_events = sampler.sample([10, 20])
@@ -127,11 +135,20 @@ def test_dummy_model_from_segments(df_segments) -> None:
     assert list(df_events.values.sum(axis=1)) == [10, 20]
 
 
+def test_dummy_model_from_segments_without_names() -> None:
+    # A default integer index carries no segment names to store
+    df = pd.DataFrame(np.ones((2, 168)))
+    model = DummyModel.from_segments(df)
+
+    assert not hasattr(model, "segment_names_")
+
+
 def test_dummy_model_from_segments_with_weights(df_segments) -> None:
     weights = [3, 1]
     model = DummyModel.from_segments(df_segments, weights=weights)
 
     assert model.n_components == 2
+    assert model.segment_names_ == ["Mornings", "Evenings"]
     # Each row is scaled by its weight — check ratios match the original slot counts
     base = DummyModel.from_segments(df_segments)
     for i, w in enumerate(weights):

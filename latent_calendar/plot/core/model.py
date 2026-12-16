@@ -1,6 +1,6 @@
 """Plots including a model."""
 
-from collections.abc import Iterable
+from collections.abc import Iterable, Mapping
 
 import matplotlib.pyplot as plt
 import numpy as np
@@ -359,6 +359,7 @@ def plot_model_components(
     max_cols: int = 5,
     divergent: bool = True,
     components: Iterable[int] | None = None,
+    titles: Mapping[int, str] | None = None,
     day_labeler: DayLabeler | None = None,
     time_labeler: TimeLabeler | None = None,
 ) -> None:
@@ -369,6 +370,10 @@ def plot_model_components(
         max_cols: maximum number of columns in the grid of calendar components.
         divergent: what data to plot
         components: Specific subset of components to plot. Default is all
+        titles: Optional mapping from component index to subplot title. Takes
+            precedence over the segment names stored on the model
+            (`segment_names_` from `DummyModel.from_segments`). Components
+            without an entry fall back to the segment name or `Component N`.
         day_labeler: DayLabeler instance
         time_labeler: TimeLabeler instance
 
@@ -391,7 +396,13 @@ def plot_model_components(
     total = len(components)
     normalized_components_to_plot = model.normalized_components_[components]
 
+    segment_names = getattr(model, "segment_names_", None)
+
     def get_title(component_idx: int) -> str:
+        if titles is not None and component_idx in titles:
+            return titles[component_idx]
+        if segment_names is not None and component_idx < len(segment_names):
+            return segment_names[component_idx]
         return f"Component {component_idx}"
 
     # TOOD: refactor to just use the plot_calendar_by_row ?
