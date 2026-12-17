@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -1772,7 +1772,7 @@
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -1884,65 +1884,65 @@ Either a MultiIndex or a list of strings.</p>
     </table>
 
 
-            <details class="quote">
+            <details class="mkdocstrings-source">
               <summary>Source code in <code>latent_calendar/const.py</code></summary>
-              <div class="language-python highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-42">42</a></span>
-<span class="normal"><a href="#__codelineno-0-43">43</a></span>
-<span class="normal"><a href="#__codelineno-0-44">44</a></span>
-<span class="normal"><a href="#__codelineno-0-45">45</a></span>
-<span class="normal"><a href="#__codelineno-0-46">46</a></span>
-<span class="normal"><a href="#__codelineno-0-47">47</a></span>
-<span class="normal"><a href="#__codelineno-0-48">48</a></span>
-<span class="normal"><a href="#__codelineno-0-49">49</a></span>
-<span class="normal"><a href="#__codelineno-0-50">50</a></span>
-<span class="normal"><a href="#__codelineno-0-51">51</a></span>
-<span class="normal"><a href="#__codelineno-0-52">52</a></span>
-<span class="normal"><a href="#__codelineno-0-53">53</a></span>
-<span class="normal"><a href="#__codelineno-0-54">54</a></span>
-<span class="normal"><a href="#__codelineno-0-55">55</a></span>
-<span class="normal"><a href="#__codelineno-0-56">56</a></span>
-<span class="normal"><a href="#__codelineno-0-57">57</a></span>
-<span class="normal"><a href="#__codelineno-0-58">58</a></span>
-<span class="normal"><a href="#__codelineno-0-59">59</a></span>
-<span class="normal"><a href="#__codelineno-0-60">60</a></span>
-<span class="normal"><a href="#__codelineno-0-61">61</a></span>
-<span class="normal"><a href="#__codelineno-0-62">62</a></span>
-<span class="normal"><a href="#__codelineno-0-63">63</a></span>
-<span class="normal"><a href="#__codelineno-0-64">64</a></span>
-<span class="normal"><a href="#__codelineno-0-65">65</a></span>
-<span class="normal"><a href="#__codelineno-0-66">66</a></span>
-<span class="normal"><a href="#__codelineno-0-67">67</a></span>
-<span class="normal"><a href="#__codelineno-0-68">68</a></span>
-<span class="normal"><a href="#__codelineno-0-69">69</a></span>
-<span class="normal"><a href="#__codelineno-0-70">70</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-42"><a id="__codelineno-0-42" name="__codelineno-0-42"></a><span class="k">def</span><span class="w"> </span><span class="nf">create_full_vocab</span><span class="p">(</span>
-</span><span id="__span-0-43"><a id="__codelineno-0-43" name="__codelineno-0-43"></a>    <span class="n">days_in_week</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
-</span><span id="__span-0-44"><a id="__codelineno-0-44" name="__codelineno-0-44"></a>    <span class="n">minutes</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
-</span><span id="__span-0-45"><a id="__codelineno-0-45" name="__codelineno-0-45"></a>    <span class="n">as_multiindex</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
-</span><span id="__span-0-46"><a id="__codelineno-0-46" name="__codelineno-0-46"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">MultiIndex</span> <span class="o">|</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]:</span>
-</span><span id="__span-0-47"><a id="__codelineno-0-47" name="__codelineno-0-47"></a><span class="w">    </span><span class="sd">"""Create the full vocabulary of the dataset.</span>
-</span><span id="__span-0-48"><a id="__codelineno-0-48" name="__codelineno-0-48"></a>
-</span><span id="__span-0-49"><a id="__codelineno-0-49" name="__codelineno-0-49"></a><span class="sd">    Args:</span>
-</span><span id="__span-0-50"><a id="__codelineno-0-50" name="__codelineno-0-50"></a><span class="sd">        days_in_week: Number of days in the week.</span>
-</span><span id="__span-0-51"><a id="__codelineno-0-51" name="__codelineno-0-51"></a><span class="sd">        minutes: Number of minutes to discretize the hours by.</span>
-</span><span id="__span-0-52"><a id="__codelineno-0-52" name="__codelineno-0-52"></a><span class="sd">        as_multiindex: Whether to return a multiindex or a list of strings.</span>
-</span><span id="__span-0-53"><a id="__codelineno-0-53" name="__codelineno-0-53"></a>
-</span><span id="__span-0-54"><a id="__codelineno-0-54" name="__codelineno-0-54"></a><span class="sd">    Returns:</span>
-</span><span id="__span-0-55"><a id="__codelineno-0-55" name="__codelineno-0-55"></a><span class="sd">        The full vocabulary of the dataset.</span>
-</span><span id="__span-0-56"><a id="__codelineno-0-56" name="__codelineno-0-56"></a><span class="sd">            Either a MultiIndex or a list of strings.</span>
-</span><span id="__span-0-57"><a id="__codelineno-0-57" name="__codelineno-0-57"></a>
-</span><span id="__span-0-58"><a id="__codelineno-0-58" name="__codelineno-0-58"></a><span class="sd">    """</span>
-</span><span id="__span-0-59"><a id="__codelineno-0-59" name="__codelineno-0-59"></a>
-</span><span id="__span-0-60"><a id="__codelineno-0-60" name="__codelineno-0-60"></a>    <span class="k">if</span> <span class="ow">not</span> <span class="n">as_multiindex</span><span class="p">:</span>
-</span><span id="__span-0-61"><a id="__codelineno-0-61" name="__codelineno-0-61"></a>        <span class="k">return</span> <span class="p">[</span>
-</span><span id="__span-0-62"><a id="__codelineno-0-62" name="__codelineno-0-62"></a>            <span class="n">format_dow_hour</span><span class="p">(</span><span class="n">day_of_week</span><span class="p">,</span> <span class="n">hour</span><span class="p">)</span>
-</span><span id="__span-0-63"><a id="__codelineno-0-63" name="__codelineno-0-63"></a>            <span class="k">for</span> <span class="n">day_of_week</span><span class="p">,</span> <span class="n">hour</span> <span class="ow">in</span> <span class="n">product</span><span class="p">(</span>
-</span><span id="__span-0-64"><a id="__codelineno-0-64" name="__codelineno-0-64"></a>                <span class="nb">range</span><span class="p">(</span><span class="n">days_in_week</span><span class="p">),</span> <span class="n">dicretized_hours</span><span class="p">(</span><span class="n">minutes</span><span class="p">)</span>
-</span><span id="__span-0-65"><a id="__codelineno-0-65" name="__codelineno-0-65"></a>            <span class="p">)</span>
-</span><span id="__span-0-66"><a id="__codelineno-0-66" name="__codelineno-0-66"></a>        <span class="p">]</span>
-</span><span id="__span-0-67"><a id="__codelineno-0-67" name="__codelineno-0-67"></a>
-</span><span id="__span-0-68"><a id="__codelineno-0-68" name="__codelineno-0-68"></a>    <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">MultiIndex</span><span class="o">.</span><span class="n">from_product</span><span class="p">(</span>
-</span><span id="__span-0-69"><a id="__codelineno-0-69" name="__codelineno-0-69"></a>        <span class="p">[</span><span class="nb">range</span><span class="p">(</span><span class="n">days_in_week</span><span class="p">),</span> <span class="n">dicretized_hours</span><span class="p">(</span><span class="n">minutes</span><span class="p">)],</span> <span class="n">names</span><span class="o">=</span><span class="p">[</span><span class="s2">"day_of_week"</span><span class="p">,</span> <span class="s2">"hour"</span><span class="p">]</span>
-</span><span id="__span-0-70"><a id="__codelineno-0-70" name="__codelineno-0-70"></a>    <span class="p">)</span>
+              <div class="language-python highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-42">42</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-43">43</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-44">44</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-45">45</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-46">46</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-47">47</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-48">48</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-49">49</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-50">50</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-51">51</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-52">52</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-53">53</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-54">54</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-55">55</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-56">56</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-57">57</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-58">58</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-59">59</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-60">60</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-61">61</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-62">62</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-63">63</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-64">64</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-65">65</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-66">66</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-67">67</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-68">68</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-69">69</a></span>
+<span class="normal"><a href="#latent_calendar.const.create_full_vocab--source--__codelineno-0-70">70</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="latent_calendar.const.create_full_vocab--source--__span-0-42"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-42" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-42"></a><span class="k">def</span><span class="w"> </span><span class="nf">create_full_vocab</span><span class="p">(</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-43"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-43" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-43"></a>    <span class="n">days_in_week</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-44"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-44" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-44"></a>    <span class="n">minutes</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-45"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-45" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-45"></a>    <span class="n">as_multiindex</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-46"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-46" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-46"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">MultiIndex</span> <span class="o">|</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]:</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-47"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-47" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-47"></a><span class="w">    </span><span class="sd">"""Create the full vocabulary of the dataset.</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-48"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-48" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-48"></a>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-49"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-49" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-49"></a><span class="sd">    Args:</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-50"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-50" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-50"></a><span class="sd">        days_in_week: Number of days in the week.</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-51"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-51" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-51"></a><span class="sd">        minutes: Number of minutes to discretize the hours by.</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-52"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-52" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-52"></a><span class="sd">        as_multiindex: Whether to return a multiindex or a list of strings.</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-53"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-53" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-53"></a>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-54"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-54" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-54"></a><span class="sd">    Returns:</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-55"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-55" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-55"></a><span class="sd">        The full vocabulary of the dataset.</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-56"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-56" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-56"></a><span class="sd">            Either a MultiIndex or a list of strings.</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-57"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-57" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-57"></a>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-58"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-58" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-58"></a><span class="sd">    """</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-59"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-59" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-59"></a>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-60"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-60" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-60"></a>    <span class="k">if</span> <span class="ow">not</span> <span class="n">as_multiindex</span><span class="p">:</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-61"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-61" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-61"></a>        <span class="k">return</span> <span class="p">[</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-62"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-62" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-62"></a>            <span class="n">format_dow_hour</span><span class="p">(</span><span class="n">day_of_week</span><span class="p">,</span> <span class="n">hour</span><span class="p">)</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-63"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-63" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-63"></a>            <span class="k">for</span> <span class="n">day_of_week</span><span class="p">,</span> <span class="n">hour</span> <span class="ow">in</span> <span class="n">product</span><span class="p">(</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-64"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-64" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-64"></a>                <span class="nb">range</span><span class="p">(</span><span class="n">days_in_week</span><span class="p">),</span> <span class="n">dicretized_hours</span><span class="p">(</span><span class="n">minutes</span><span class="p">)</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-65"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-65" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-65"></a>            <span class="p">)</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-66"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-66" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-66"></a>        <span class="p">]</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-67"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-67" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-67"></a>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-68"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-68" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-68"></a>    <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">MultiIndex</span><span class="o">.</span><span class="n">from_product</span><span class="p">(</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-69"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-69" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-69"></a>        <span class="p">[</span><span class="nb">range</span><span class="p">(</span><span class="n">days_in_week</span><span class="p">),</span> <span class="n">dicretized_hours</span><span class="p">(</span><span class="n">minutes</span><span class="p">)],</span> <span class="n">names</span><span class="o">=</span><span class="p">[</span><span class="s2">"day_of_week"</span><span class="p">,</span> <span class="s2">"hour"</span><span class="p">]</span>
+</span><span id="latent_calendar.const.create_full_vocab--source--__span-0-70"><a id="latent_calendar.const.create_full_vocab--source--__codelineno-0-70" name="latent_calendar.const.create_full_vocab--source--__codelineno-0-70"></a>    <span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
             </details>
     </div>
@@ -2086,10 +2086,10 @@ Either a MultiIndex or a list of strings.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.tabs", "navigation.expand", "navigation.top"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.tabs", "navigation.expand", "navigation.top"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../javascripts/mathjax.js"></script>
       

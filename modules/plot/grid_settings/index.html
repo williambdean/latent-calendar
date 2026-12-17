@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -1836,7 +1836,7 @@
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -1884,59 +1884,59 @@
     </table>
 
 
-            <details class="quote">
+            <details class="mkdocstrings-source">
               <summary>Source code in <code>latent_calendar/plot/grid_settings.py</code></summary>
-              <div class="language-python highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-65">65</a></span>
-<span class="normal"><a href="#__codelineno-0-66">66</a></span>
-<span class="normal"><a href="#__codelineno-0-67">67</a></span>
-<span class="normal"><a href="#__codelineno-0-68">68</a></span>
-<span class="normal"><a href="#__codelineno-0-69">69</a></span>
-<span class="normal"><a href="#__codelineno-0-70">70</a></span>
-<span class="normal"><a href="#__codelineno-0-71">71</a></span>
-<span class="normal"><a href="#__codelineno-0-72">72</a></span>
-<span class="normal"><a href="#__codelineno-0-73">73</a></span>
-<span class="normal"><a href="#__codelineno-0-74">74</a></span>
-<span class="normal"><a href="#__codelineno-0-75">75</a></span>
-<span class="normal"><a href="#__codelineno-0-76">76</a></span>
-<span class="normal"><a href="#__codelineno-0-77">77</a></span>
-<span class="normal"><a href="#__codelineno-0-78">78</a></span>
-<span class="normal"><a href="#__codelineno-0-79">79</a></span>
-<span class="normal"><a href="#__codelineno-0-80">80</a></span>
-<span class="normal"><a href="#__codelineno-0-81">81</a></span>
-<span class="normal"><a href="#__codelineno-0-82">82</a></span>
-<span class="normal"><a href="#__codelineno-0-83">83</a></span>
-<span class="normal"><a href="#__codelineno-0-84">84</a></span>
-<span class="normal"><a href="#__codelineno-0-85">85</a></span>
-<span class="normal"><a href="#__codelineno-0-86">86</a></span>
-<span class="normal"><a href="#__codelineno-0-87">87</a></span>
-<span class="normal"><a href="#__codelineno-0-88">88</a></span>
-<span class="normal"><a href="#__codelineno-0-89">89</a></span>
-<span class="normal"><a href="#__codelineno-0-90">90</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-65"><a id="__codelineno-0-65" name="__codelineno-0-65"></a><span class="k">def</span><span class="w"> </span><span class="nf">default_plot_axes_in_grid</span><span class="p">(</span>
-</span><span id="__span-0-66"><a id="__codelineno-0-66" name="__codelineno-0-66"></a>    <span class="n">nrows</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
-</span><span id="__span-0-67"><a id="__codelineno-0-67" name="__codelineno-0-67"></a>    <span class="n">ncols</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
-</span><span id="__span-0-68"><a id="__codelineno-0-68" name="__codelineno-0-68"></a>    <span class="n">total</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-</span><span id="__span-0-69"><a id="__codelineno-0-69" name="__codelineno-0-69"></a>    <span class="n">day_labeler</span><span class="p">:</span> <span class="n">DayLabeler</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-</span><span id="__span-0-70"><a id="__codelineno-0-70" name="__codelineno-0-70"></a>    <span class="n">time_labeler</span><span class="p">:</span> <span class="n">TimeLabeler</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-</span><span id="__span-0-71"><a id="__codelineno-0-71" name="__codelineno-0-71"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Generator</span><span class="p">[</span><span class="n">PlotAxes</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">]:</span>
-</span><span id="__span-0-72"><a id="__codelineno-0-72" name="__codelineno-0-72"></a><span class="w">    </span><span class="sd">"""Additional layer on the display_settings_in_grid in order to modify the settings.</span>
-</span><span id="__span-0-73"><a id="__codelineno-0-73" name="__codelineno-0-73"></a>
-</span><span id="__span-0-74"><a id="__codelineno-0-74" name="__codelineno-0-74"></a><span class="sd">    Yields:</span>
-</span><span id="__span-0-75"><a id="__codelineno-0-75" name="__codelineno-0-75"></a><span class="sd">        PlotAxes instance with appropriate display settings based on the position in the grid.</span>
-</span><span id="__span-0-76"><a id="__codelineno-0-76" name="__codelineno-0-76"></a>
-</span><span id="__span-0-77"><a id="__codelineno-0-77" name="__codelineno-0-77"></a><span class="sd">    """</span>
-</span><span id="__span-0-78"><a id="__codelineno-0-78" name="__codelineno-0-78"></a>    <span class="n">day_labeler</span> <span class="o">=</span> <span class="n">day_labeler</span> <span class="k">if</span> <span class="n">day_labeler</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">DayLabeler</span><span class="p">()</span>
-</span><span id="__span-0-79"><a id="__codelineno-0-79" name="__codelineno-0-79"></a>    <span class="n">default_stride</span> <span class="o">=</span> <span class="mi">2</span> <span class="k">if</span> <span class="n">nrows</span> <span class="o">&lt;=</span> <span class="mi">2</span> <span class="k">else</span> <span class="mi">4</span>
-</span><span id="__span-0-80"><a id="__codelineno-0-80" name="__codelineno-0-80"></a>    <span class="n">time_labeler</span> <span class="o">=</span> <span class="p">(</span>
-</span><span id="__span-0-81"><a id="__codelineno-0-81" name="__codelineno-0-81"></a>        <span class="n">time_labeler</span> <span class="k">if</span> <span class="n">time_labeler</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">TimeLabeler</span><span class="p">(</span><span class="n">stride</span><span class="o">=</span><span class="n">default_stride</span><span class="p">)</span>
-</span><span id="__span-0-82"><a id="__codelineno-0-82" name="__codelineno-0-82"></a>    <span class="p">)</span>
-</span><span id="__span-0-83"><a id="__codelineno-0-83" name="__codelineno-0-83"></a>
-</span><span id="__span-0-84"><a id="__codelineno-0-84" name="__codelineno-0-84"></a>    <span class="k">for</span> <span class="n">display_settings</span> <span class="ow">in</span> <span class="n">display_settings_in_grid</span><span class="p">(</span>
-</span><span id="__span-0-85"><a id="__codelineno-0-85" name="__codelineno-0-85"></a>        <span class="n">nrows</span><span class="o">=</span><span class="n">nrows</span><span class="p">,</span> <span class="n">ncols</span><span class="o">=</span><span class="n">ncols</span><span class="p">,</span> <span class="n">total</span><span class="o">=</span><span class="n">total</span>
-</span><span id="__span-0-86"><a id="__codelineno-0-86" name="__codelineno-0-86"></a>    <span class="p">):</span>
-</span><span id="__span-0-87"><a id="__codelineno-0-87" name="__codelineno-0-87"></a>        <span class="n">day_labeler</span><span class="o">.</span><span class="n">display</span> <span class="o">=</span> <span class="n">display_settings</span><span class="o">.</span><span class="n">x</span>
-</span><span id="__span-0-88"><a id="__codelineno-0-88" name="__codelineno-0-88"></a>        <span class="n">time_labeler</span><span class="o">.</span><span class="n">display</span> <span class="o">=</span> <span class="n">display_settings</span><span class="o">.</span><span class="n">y</span>
-</span><span id="__span-0-89"><a id="__codelineno-0-89" name="__codelineno-0-89"></a>
-</span><span id="__span-0-90"><a id="__codelineno-0-90" name="__codelineno-0-90"></a>        <span class="k">yield</span> <span class="n">day_labeler</span><span class="p">,</span> <span class="n">time_labeler</span>
+              <div class="language-python highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-65">65</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-66">66</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-67">67</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-68">68</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-69">69</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-70">70</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-71">71</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-72">72</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-73">73</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-74">74</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-75">75</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-76">76</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-77">77</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-78">78</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-79">79</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-80">80</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-81">81</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-82">82</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-83">83</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-84">84</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-85">85</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-86">86</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-87">87</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-88">88</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-89">89</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-90">90</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-65"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-65" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-65"></a><span class="k">def</span><span class="w"> </span><span class="nf">default_plot_axes_in_grid</span><span class="p">(</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-66"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-66" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-66"></a>    <span class="n">nrows</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-67"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-67" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-67"></a>    <span class="n">ncols</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-68"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-68" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-68"></a>    <span class="n">total</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-69"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-69" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-69"></a>    <span class="n">day_labeler</span><span class="p">:</span> <span class="n">DayLabeler</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-70"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-70" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-70"></a>    <span class="n">time_labeler</span><span class="p">:</span> <span class="n">TimeLabeler</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-71"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-71" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-71"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Generator</span><span class="p">[</span><span class="n">PlotAxes</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">]:</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-72"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-72" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-72"></a><span class="w">    </span><span class="sd">"""Additional layer on the display_settings_in_grid in order to modify the settings.</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-73"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-73" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-73"></a>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-74"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-74" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-74"></a><span class="sd">    Yields:</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-75"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-75" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-75"></a><span class="sd">        PlotAxes instance with appropriate display settings based on the position in the grid.</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-76"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-76" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-76"></a>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-77"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-77" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-77"></a><span class="sd">    """</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-78"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-78" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-78"></a>    <span class="n">day_labeler</span> <span class="o">=</span> <span class="n">day_labeler</span> <span class="k">if</span> <span class="n">day_labeler</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">DayLabeler</span><span class="p">()</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-79"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-79" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-79"></a>    <span class="n">default_stride</span> <span class="o">=</span> <span class="mi">2</span> <span class="k">if</span> <span class="n">nrows</span> <span class="o">&lt;=</span> <span class="mi">2</span> <span class="k">else</span> <span class="mi">4</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-80"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-80" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-80"></a>    <span class="n">time_labeler</span> <span class="o">=</span> <span class="p">(</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-81"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-81" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-81"></a>        <span class="n">time_labeler</span> <span class="k">if</span> <span class="n">time_labeler</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">TimeLabeler</span><span class="p">(</span><span class="n">stride</span><span class="o">=</span><span class="n">default_stride</span><span class="p">)</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-82"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-82" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-82"></a>    <span class="p">)</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-83"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-83" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-83"></a>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-84"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-84" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-84"></a>    <span class="k">for</span> <span class="n">display_settings</span> <span class="ow">in</span> <span class="n">display_settings_in_grid</span><span class="p">(</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-85"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-85" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-85"></a>        <span class="n">nrows</span><span class="o">=</span><span class="n">nrows</span><span class="p">,</span> <span class="n">ncols</span><span class="o">=</span><span class="n">ncols</span><span class="p">,</span> <span class="n">total</span><span class="o">=</span><span class="n">total</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-86"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-86" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-86"></a>    <span class="p">):</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-87"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-87" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-87"></a>        <span class="n">day_labeler</span><span class="o">.</span><span class="n">display</span> <span class="o">=</span> <span class="n">display_settings</span><span class="o">.</span><span class="n">x</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-88"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-88" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-88"></a>        <span class="n">time_labeler</span><span class="o">.</span><span class="n">display</span> <span class="o">=</span> <span class="n">display_settings</span><span class="o">.</span><span class="n">y</span>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-89"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-89" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-89"></a>
+</span><span id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__span-0-90"><a id="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-90" name="latent_calendar.plot.grid_settings.default_plot_axes_in_grid--source--__codelineno-0-90"></a>        <span class="k">yield</span> <span class="n">day_labeler</span><span class="p">,</span> <span class="n">time_labeler</span>
 </span></code></pre></div></td></tr></table></div>
             </details>
     </div>
@@ -1986,49 +1986,49 @@
     </table>
 
 
-            <details class="quote">
+            <details class="mkdocstrings-source">
               <summary>Source code in <code>latent_calendar/plot/grid_settings.py</code></summary>
-              <div class="language-python highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-39">39</a></span>
-<span class="normal"><a href="#__codelineno-0-40">40</a></span>
-<span class="normal"><a href="#__codelineno-0-41">41</a></span>
-<span class="normal"><a href="#__codelineno-0-42">42</a></span>
-<span class="normal"><a href="#__codelineno-0-43">43</a></span>
-<span class="normal"><a href="#__codelineno-0-44">44</a></span>
-<span class="normal"><a href="#__codelineno-0-45">45</a></span>
-<span class="normal"><a href="#__codelineno-0-46">46</a></span>
-<span class="normal"><a href="#__codelineno-0-47">47</a></span>
-<span class="normal"><a href="#__codelineno-0-48">48</a></span>
-<span class="normal"><a href="#__codelineno-0-49">49</a></span>
-<span class="normal"><a href="#__codelineno-0-50">50</a></span>
-<span class="normal"><a href="#__codelineno-0-51">51</a></span>
-<span class="normal"><a href="#__codelineno-0-52">52</a></span>
-<span class="normal"><a href="#__codelineno-0-53">53</a></span>
-<span class="normal"><a href="#__codelineno-0-54">54</a></span>
-<span class="normal"><a href="#__codelineno-0-55">55</a></span>
-<span class="normal"><a href="#__codelineno-0-56">56</a></span>
-<span class="normal"><a href="#__codelineno-0-57">57</a></span>
-<span class="normal"><a href="#__codelineno-0-58">58</a></span>
-<span class="normal"><a href="#__codelineno-0-59">59</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-39"><a id="__codelineno-0-39" name="__codelineno-0-39"></a><span class="k">def</span><span class="w"> </span><span class="nf">display_settings_in_grid</span><span class="p">(</span>
-</span><span id="__span-0-40"><a id="__codelineno-0-40" name="__codelineno-0-40"></a>    <span class="n">nrows</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
-</span><span id="__span-0-41"><a id="__codelineno-0-41" name="__codelineno-0-41"></a>    <span class="n">ncols</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
-</span><span id="__span-0-42"><a id="__codelineno-0-42" name="__codelineno-0-42"></a>    <span class="n">total</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-</span><span id="__span-0-43"><a id="__codelineno-0-43" name="__codelineno-0-43"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Generator</span><span class="p">[</span><span class="n">DisplaySettings</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">]:</span>
-</span><span id="__span-0-44"><a id="__codelineno-0-44" name="__codelineno-0-44"></a><span class="w">    </span><span class="sd">"""Helper for display logic in a grid.</span>
-</span><span id="__span-0-45"><a id="__codelineno-0-45" name="__codelineno-0-45"></a>
-</span><span id="__span-0-46"><a id="__codelineno-0-46" name="__codelineno-0-46"></a><span class="sd">    Can be used with zip since zip function will stop at the shorts of the iterators</span>
-</span><span id="__span-0-47"><a id="__codelineno-0-47" name="__codelineno-0-47"></a>
-</span><span id="__span-0-48"><a id="__codelineno-0-48" name="__codelineno-0-48"></a><span class="sd">    Yields:</span>
-</span><span id="__span-0-49"><a id="__codelineno-0-49" name="__codelineno-0-49"></a><span class="sd">        DisplaySettings instance with the appropriate settings based on position in the grid.</span>
-</span><span id="__span-0-50"><a id="__codelineno-0-50" name="__codelineno-0-50"></a>
-</span><span id="__span-0-51"><a id="__codelineno-0-51" name="__codelineno-0-51"></a><span class="sd">    """</span>
-</span><span id="__span-0-52"><a id="__codelineno-0-52" name="__codelineno-0-52"></a>    <span class="n">total</span> <span class="o">=</span> <span class="n">total</span> <span class="k">if</span> <span class="n">total</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">nrows</span> <span class="o">*</span> <span class="n">ncols</span>
-</span><span id="__span-0-53"><a id="__codelineno-0-53" name="__codelineno-0-53"></a>
-</span><span id="__span-0-54"><a id="__codelineno-0-54" name="__codelineno-0-54"></a>    <span class="k">yield from</span> <span class="p">(</span>
-</span><span id="__span-0-55"><a id="__codelineno-0-55" name="__codelineno-0-55"></a>        <span class="n">DisplaySettings</span><span class="p">(</span>
-</span><span id="__span-0-56"><a id="__codelineno-0-56" name="__codelineno-0-56"></a>            <span class="n">x</span><span class="o">=</span><span class="n">last_in_column</span><span class="p">(</span><span class="n">i</span><span class="p">,</span> <span class="n">nrows</span><span class="p">,</span> <span class="n">ncols</span><span class="p">,</span> <span class="n">total</span><span class="p">),</span> <span class="n">y</span><span class="o">=</span><span class="n">is_left_edge</span><span class="p">(</span><span class="n">i</span><span class="p">,</span> <span class="n">ncols</span><span class="p">)</span>
-</span><span id="__span-0-57"><a id="__codelineno-0-57" name="__codelineno-0-57"></a>        <span class="p">)</span>
-</span><span id="__span-0-58"><a id="__codelineno-0-58" name="__codelineno-0-58"></a>        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">total</span><span class="p">)</span>
-</span><span id="__span-0-59"><a id="__codelineno-0-59" name="__codelineno-0-59"></a>    <span class="p">)</span>
+              <div class="language-python highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-39">39</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-40">40</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-41">41</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-42">42</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-43">43</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-44">44</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-45">45</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-46">46</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-47">47</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-48">48</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-49">49</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-50">50</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-51">51</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-52">52</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-53">53</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-54">54</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-55">55</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-56">56</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-57">57</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-58">58</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-59">59</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-39"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-39" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-39"></a><span class="k">def</span><span class="w"> </span><span class="nf">display_settings_in_grid</span><span class="p">(</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-40"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-40" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-40"></a>    <span class="n">nrows</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-41"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-41" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-41"></a>    <span class="n">ncols</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-42"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-42" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-42"></a>    <span class="n">total</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-43"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-43" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-43"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Generator</span><span class="p">[</span><span class="n">DisplaySettings</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">]:</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-44"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-44" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-44"></a><span class="w">    </span><span class="sd">"""Helper for display logic in a grid.</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-45"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-45" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-45"></a>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-46"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-46" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-46"></a><span class="sd">    Can be used with zip since zip function will stop at the shorts of the iterators</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-47"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-47" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-47"></a>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-48"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-48" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-48"></a><span class="sd">    Yields:</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-49"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-49" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-49"></a><span class="sd">        DisplaySettings instance with the appropriate settings based on position in the grid.</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-50"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-50" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-50"></a>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-51"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-51" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-51"></a><span class="sd">    """</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-52"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-52" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-52"></a>    <span class="n">total</span> <span class="o">=</span> <span class="n">total</span> <span class="k">if</span> <span class="n">total</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">nrows</span> <span class="o">*</span> <span class="n">ncols</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-53"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-53" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-53"></a>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-54"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-54" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-54"></a>    <span class="k">yield from</span> <span class="p">(</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-55"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-55" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-55"></a>        <span class="n">DisplaySettings</span><span class="p">(</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-56"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-56" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-56"></a>            <span class="n">x</span><span class="o">=</span><span class="n">last_in_column</span><span class="p">(</span><span class="n">i</span><span class="p">,</span> <span class="n">nrows</span><span class="p">,</span> <span class="n">ncols</span><span class="p">,</span> <span class="n">total</span><span class="p">),</span> <span class="n">y</span><span class="o">=</span><span class="n">is_left_edge</span><span class="p">(</span><span class="n">i</span><span class="p">,</span> <span class="n">ncols</span><span class="p">)</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-57"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-57" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-57"></a>        <span class="p">)</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-58"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-58" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-58"></a>        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">total</span><span class="p">)</span>
+</span><span id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__span-0-59"><a id="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-59" name="latent_calendar.plot.grid_settings.display_settings_in_grid--source--__codelineno-0-59"></a>    <span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
             </details>
     </div>
@@ -2049,25 +2049,25 @@
         <p>Return the number of rows and cols.</p>
 
 
-            <details class="quote">
+            <details class="mkdocstrings-source">
               <summary>Source code in <code>latent_calendar/plot/grid_settings.py</code></summary>
-              <div class="language-python highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-106">106</a></span>
-<span class="normal"><a href="#__codelineno-0-107">107</a></span>
-<span class="normal"><a href="#__codelineno-0-108">108</a></span>
-<span class="normal"><a href="#__codelineno-0-109">109</a></span>
-<span class="normal"><a href="#__codelineno-0-110">110</a></span>
-<span class="normal"><a href="#__codelineno-0-111">111</a></span>
-<span class="normal"><a href="#__codelineno-0-112">112</a></span>
-<span class="normal"><a href="#__codelineno-0-113">113</a></span>
-<span class="normal"><a href="#__codelineno-0-114">114</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-106"><a id="__codelineno-0-106" name="__codelineno-0-106"></a><span class="k">def</span><span class="w"> </span><span class="nf">get_rows_and_cols</span><span class="p">(</span><span class="n">n</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">max_cols</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]:</span>
-</span><span id="__span-0-107"><a id="__codelineno-0-107" name="__codelineno-0-107"></a><span class="w">    </span><span class="sd">"""Return the number of rows and cols."""</span>
-</span><span id="__span-0-108"><a id="__codelineno-0-108" name="__codelineno-0-108"></a>    <span class="n">nrows</span> <span class="o">=</span> <span class="nb">max</span><span class="p">((</span><span class="n">n</span> <span class="o">//</span> <span class="n">max_cols</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
-</span><span id="__span-0-109"><a id="__codelineno-0-109" name="__codelineno-0-109"></a>    <span class="n">ncols</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">max_cols</span><span class="p">)</span>
-</span><span id="__span-0-110"><a id="__codelineno-0-110" name="__codelineno-0-110"></a>
-</span><span id="__span-0-111"><a id="__codelineno-0-111" name="__codelineno-0-111"></a>    <span class="k">if</span> <span class="n">n</span> <span class="o">%</span> <span class="n">max_cols</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-</span><span id="__span-0-112"><a id="__codelineno-0-112" name="__codelineno-0-112"></a>        <span class="n">nrows</span> <span class="o">-=</span> <span class="mi">1</span>
-</span><span id="__span-0-113"><a id="__codelineno-0-113" name="__codelineno-0-113"></a>
-</span><span id="__span-0-114"><a id="__codelineno-0-114" name="__codelineno-0-114"></a>    <span class="k">return</span> <span class="n">nrows</span><span class="p">,</span> <span class="n">ncols</span>
+              <div class="language-python highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-106">106</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-107">107</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-108">108</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-109">109</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-110">110</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-111">111</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-112">112</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-113">113</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-114">114</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__span-0-106"><a id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-106" name="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-106"></a><span class="k">def</span><span class="w"> </span><span class="nf">get_rows_and_cols</span><span class="p">(</span><span class="n">n</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">max_cols</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]:</span>
+</span><span id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__span-0-107"><a id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-107" name="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-107"></a><span class="w">    </span><span class="sd">"""Return the number of rows and cols."""</span>
+</span><span id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__span-0-108"><a id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-108" name="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-108"></a>    <span class="n">nrows</span> <span class="o">=</span> <span class="nb">max</span><span class="p">((</span><span class="n">n</span> <span class="o">//</span> <span class="n">max_cols</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+</span><span id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__span-0-109"><a id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-109" name="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-109"></a>    <span class="n">ncols</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">max_cols</span><span class="p">)</span>
+</span><span id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__span-0-110"><a id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-110" name="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-110"></a>
+</span><span id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__span-0-111"><a id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-111" name="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-111"></a>    <span class="k">if</span> <span class="n">n</span> <span class="o">%</span> <span class="n">max_cols</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+</span><span id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__span-0-112"><a id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-112" name="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-112"></a>        <span class="n">nrows</span> <span class="o">-=</span> <span class="mi">1</span>
+</span><span id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__span-0-113"><a id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-113" name="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-113"></a>
+</span><span id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__span-0-114"><a id="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-114" name="latent_calendar.plot.grid_settings.get_rows_and_cols--source--__codelineno-0-114"></a>    <span class="k">return</span> <span class="n">nrows</span><span class="p">,</span> <span class="n">ncols</span>
 </span></code></pre></div></td></tr></table></div>
             </details>
     </div>
@@ -2089,29 +2089,29 @@
 <p>Using this instead of plt.subplots(ncols, nrows) and deleting</p>
 
 
-            <details class="quote">
+            <details class="mkdocstrings-source">
               <summary>Source code in <code>latent_calendar/plot/grid_settings.py</code></summary>
-              <div class="language-python highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-93"> 93</a></span>
-<span class="normal"><a href="#__codelineno-0-94"> 94</a></span>
-<span class="normal"><a href="#__codelineno-0-95"> 95</a></span>
-<span class="normal"><a href="#__codelineno-0-96"> 96</a></span>
-<span class="normal"><a href="#__codelineno-0-97"> 97</a></span>
-<span class="normal"><a href="#__codelineno-0-98"> 98</a></span>
-<span class="normal"><a href="#__codelineno-0-99"> 99</a></span>
-<span class="normal"><a href="#__codelineno-0-100">100</a></span>
-<span class="normal"><a href="#__codelineno-0-101">101</a></span>
-<span class="normal"><a href="#__codelineno-0-102">102</a></span>
-<span class="normal"><a href="#__codelineno-0-103">103</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-93"><a id="__codelineno-0-93" name="__codelineno-0-93"></a><span class="k">def</span><span class="w"> </span><span class="nf">grid_axes</span><span class="p">(</span><span class="n">nrows</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">ncols</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">total</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Generator</span><span class="p">[</span><span class="n">plt</span><span class="o">.</span><span class="n">Axes</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">]:</span>
-</span><span id="__span-0-94"><a id="__codelineno-0-94" name="__codelineno-0-94"></a><span class="w">    </span><span class="sd">"""Yields a grid of size nrow, ncols with total cap.</span>
-</span><span id="__span-0-95"><a id="__codelineno-0-95" name="__codelineno-0-95"></a>
-</span><span id="__span-0-96"><a id="__codelineno-0-96" name="__codelineno-0-96"></a><span class="sd">    Using this instead of plt.subplots(ncols, nrows) and deleting</span>
-</span><span id="__span-0-97"><a id="__codelineno-0-97" name="__codelineno-0-97"></a>
-</span><span id="__span-0-98"><a id="__codelineno-0-98" name="__codelineno-0-98"></a><span class="sd">    """</span>
-</span><span id="__span-0-99"><a id="__codelineno-0-99" name="__codelineno-0-99"></a>    <span class="n">gs</span> <span class="o">=</span> <span class="n">gridspec</span><span class="o">.</span><span class="n">GridSpec</span><span class="p">(</span><span class="n">nrows</span><span class="p">,</span> <span class="n">ncols</span><span class="p">)</span>
-</span><span id="__span-0-100"><a id="__codelineno-0-100" name="__codelineno-0-100"></a>
-</span><span id="__span-0-101"><a id="__codelineno-0-101" name="__codelineno-0-101"></a>    <span class="n">fig</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">()</span>
-</span><span id="__span-0-102"><a id="__codelineno-0-102" name="__codelineno-0-102"></a>
-</span><span id="__span-0-103"><a id="__codelineno-0-103" name="__codelineno-0-103"></a>    <span class="k">yield from</span> <span class="p">(</span><span class="n">fig</span><span class="o">.</span><span class="n">add_subplot</span><span class="p">(</span><span class="n">gs</span><span class="p">[</span><span class="n">i</span><span class="p">])</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">total</span><span class="p">))</span>
+              <div class="language-python highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-93"> 93</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-94"> 94</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-95"> 95</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-96"> 96</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-97"> 97</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-98"> 98</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-99"> 99</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-100">100</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-101">101</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-102">102</a></span>
+<span class="normal"><a href="#latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-103">103</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="latent_calendar.plot.grid_settings.grid_axes--source--__span-0-93"><a id="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-93" name="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-93"></a><span class="k">def</span><span class="w"> </span><span class="nf">grid_axes</span><span class="p">(</span><span class="n">nrows</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">ncols</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">total</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Generator</span><span class="p">[</span><span class="n">plt</span><span class="o">.</span><span class="n">Axes</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">]:</span>
+</span><span id="latent_calendar.plot.grid_settings.grid_axes--source--__span-0-94"><a id="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-94" name="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-94"></a><span class="w">    </span><span class="sd">"""Yields a grid of size nrow, ncols with total cap.</span>
+</span><span id="latent_calendar.plot.grid_settings.grid_axes--source--__span-0-95"><a id="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-95" name="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-95"></a>
+</span><span id="latent_calendar.plot.grid_settings.grid_axes--source--__span-0-96"><a id="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-96" name="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-96"></a><span class="sd">    Using this instead of plt.subplots(ncols, nrows) and deleting</span>
+</span><span id="latent_calendar.plot.grid_settings.grid_axes--source--__span-0-97"><a id="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-97" name="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-97"></a>
+</span><span id="latent_calendar.plot.grid_settings.grid_axes--source--__span-0-98"><a id="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-98" name="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-98"></a><span class="sd">    """</span>
+</span><span id="latent_calendar.plot.grid_settings.grid_axes--source--__span-0-99"><a id="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-99" name="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-99"></a>    <span class="n">gs</span> <span class="o">=</span> <span class="n">gridspec</span><span class="o">.</span><span class="n">GridSpec</span><span class="p">(</span><span class="n">nrows</span><span class="p">,</span> <span class="n">ncols</span><span class="p">)</span>
+</span><span id="latent_calendar.plot.grid_settings.grid_axes--source--__span-0-100"><a id="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-100" name="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-100"></a>
+</span><span id="latent_calendar.plot.grid_settings.grid_axes--source--__span-0-101"><a id="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-101" name="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-101"></a>    <span class="n">fig</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">()</span>
+</span><span id="latent_calendar.plot.grid_settings.grid_axes--source--__span-0-102"><a id="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-102" name="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-102"></a>
+</span><span id="latent_calendar.plot.grid_settings.grid_axes--source--__span-0-103"><a id="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-103" name="latent_calendar.plot.grid_settings.grid_axes--source--__codelineno-0-103"></a>    <span class="k">yield from</span> <span class="p">(</span><span class="n">fig</span><span class="o">.</span><span class="n">add_subplot</span><span class="p">(</span><span class="n">gs</span><span class="p">[</span><span class="n">i</span><span class="p">])</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">total</span><span class="p">))</span>
 </span></code></pre></div></td></tr></table></div>
             </details>
     </div>
@@ -2255,10 +2255,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.sections", "navigation.tabs", "navigation.expand", "navigation.top"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.sections", "navigation.tabs", "navigation.expand", "navigation.top"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       
