@@ -220,14 +220,6 @@ class DummyModel(LatentCalendar):
         return np.ones((nrows, self.n_components)) / self.n_components
 
     @classmethod
-    def create(cls) -> "DummyModel":
-        """Return a dummy model ready for transforming and predicting."""
-        model = cls()
-        model.fit(X=None)
-
-        return model
-
-    @classmethod
     def from_prior(cls, prior: np.ndarray | pd.Series) -> "DummyModel":
         """Return a dummy model from a prior.
 
@@ -322,6 +314,12 @@ class DummyModel(LatentCalendar):
         model = cls()
         model.components_ = components
         model.n_components = len(df_segments)
+
+        # Segment names are only meaningful when the caller provided them,
+        # e.g. via stack_segments on named segments; a default integer index
+        # carries no name to surface in plots.
+        if not isinstance(df_segments.index, pd.RangeIndex):
+            model.segment_names_ = [str(name) for name in df_segments.index]
 
         return model
 
